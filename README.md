@@ -161,7 +161,6 @@ cover the rest of the reproduction.
 | `replay.R` | the same recipe in base R |
 | `checks.py` | the paper's summaries recomputed from the file, and structural patterns |
 | `compare.csv` | published, generated (exact) and diff for each of the 13 columns |
-| `screen/run_meta.json` | the `rngdetect` run record (inputs screened, version, date) |
 | `sources/` | the article XML and PDF and the supplementary file, for local reference; not committed |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.R`, and the `compare.csv` they write |
 
